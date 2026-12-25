@@ -158,13 +158,13 @@ function StylesParcours() {
 .csParcSeparateur {
   height: 1px;
   background: var(--cs-neon-doux);
-  margin: 1.5rem 0 2rem;
+  margin: 21px 0 34px;
 }
 
 /* Bloc de récapitulatif (étape 3, aside). */
 .csParcRecap {
   border-left: 1px solid var(--cs-neon-doux);
-  padding-left: 1.5rem;
+  padding-left: 21px;
 }
 
 /* Erreur d'envoi. */
@@ -172,8 +172,8 @@ function StylesParcours() {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  padding: 12px 14px;
-  margin-top: 1rem;
+  padding: 13px 13px;
+  margin-top: 13px;
   background: rgba(252, 165, 165, 0.07);
   color: var(--cs-erreur);
   font-size: 0.875rem;

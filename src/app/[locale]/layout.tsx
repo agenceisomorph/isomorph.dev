@@ -66,9 +66,9 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
         <BarreIsomorphDev />
         {/*
          * id="main-content" : cible du lien d'évitement — RGAA 12.1
-         * pt-16 : compense la barre fixe (64 px)
+         * pt-[64px] : compense la barre fixe (64 px)
          */}
-        <main id="main-content" className="flex-1 pt-16" tabIndex={-1}>
+        <main id="main-content" className="flex-1 pt-[64px]" tabIndex={-1}>
           {children}
         </main>
         <PiedPageIsomorphDev locale={l} />

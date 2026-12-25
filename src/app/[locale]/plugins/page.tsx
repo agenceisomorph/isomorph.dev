@@ -147,7 +147,7 @@ export default async function PluginsPage({ params }: PageProps) {
             <h2
               id="strapi-titre"
               className="type-h2 font-semibold mb-6"
-              style={{ color: "var(--cs-texte)", fontWeight: 600, borderBottom: "1px solid var(--cs-trait)", paddingBottom: "1rem" }}
+              style={{ color: "var(--cs-texte)", fontWeight: 600, borderBottom: "1px solid var(--cs-trait)", paddingBottom: "13px" }}
             >
               Strapi
             </h2>
@@ -165,7 +165,7 @@ export default async function PluginsPage({ params }: PageProps) {
             <h2
               id="shopify-titre"
               className="type-h2 font-semibold mb-6"
-              style={{ color: "var(--cs-texte)", fontWeight: 600, borderBottom: "1px solid var(--cs-trait)", paddingBottom: "1rem" }}
+              style={{ color: "var(--cs-texte)", fontWeight: 600, borderBottom: "1px solid var(--cs-trait)", paddingBottom: "13px" }}
             >
               Shopify
             </h2>

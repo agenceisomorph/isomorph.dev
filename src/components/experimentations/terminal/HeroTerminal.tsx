@@ -172,7 +172,7 @@ const STYLES = `
   position: relative;
   z-index: 3;
   width: min(62%, 760px);
-  padding: 0 0 0 clamp(24px, 6vw, 112px);
+  padding: 0 0 0 clamp(21px, 6vw, 89px);
   container-type: inline-size;
   container-name: hcColonneTexte;
   /* Toujours dans le DOM ; CSS gère la transition d'apparition */
@@ -187,7 +187,7 @@ const STYLES = `
 @media (max-width: 767px) {
   .ht-col {
     width: 100%;
-    padding: 0 24px;
+    padding: 0 21px;
   }
 }
 
@@ -200,13 +200,13 @@ const STYLES = `
   text-transform: uppercase;
   /* Blanc cassé à 72 % sur #02060d ≈ 10:1 (RGAA 4.1.2 critère 3.2, normal) */
   color: rgba(240, 249, 255, 0.72);
-  margin: 0 0 0.7em;
+  margin: 0 0 8px;
 }
 
 /* Accroche h2 */
 .ht-h2 {
   color: #f0f9ff;
-  margin: 0 0 0.45em;
+  margin: 0 0 13px;
   /* Taille : classe type-hero appliquée sur l'élément */
 }
 
@@ -231,7 +231,7 @@ const STYLES = `
 /* Chapeau */
 .ht-chapeau {
   color: rgba(240, 249, 255, 0.65);
-  margin: 0.8em 0 1.6em;
+  margin: 13px 0 21px;
   max-width: 44ch;
 }
 
@@ -293,7 +293,7 @@ const STYLES = `
   background: none;
   border: none;
   cursor: pointer;
-  padding: 4px 8px;
+  padding: 5px 8px;
   z-index: 20;
   border-radius: 2px;
   transition: color 0.2s;

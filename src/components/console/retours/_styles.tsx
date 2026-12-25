@@ -29,10 +29,10 @@ const STYLES_RETOURS = `
 }
 .csRetModaleEntete {
   display: flex; align-items: flex-start; justify-content: space-between;
-  gap: 16px; padding: 20px 24px 16px; flex-shrink: 0; position: relative;
+  gap: 13px; padding: 21px 21px 13px; flex-shrink: 0; position: relative;
 }
 .csRetModaleContenu {
-  overflow-y: auto; flex: 1; padding: 0 24px 24px;
+  overflow-y: auto; flex: 1; padding: 0 21px 21px;
   scrollbar-color: var(--cs-neon-doux) transparent; scrollbar-width: thin;
 }
 .csRetFermer {
@@ -82,8 +82,8 @@ const STYLES_RETOURS = `
 
 .csRetNotif {
   pointer-events: all; position: relative; overflow: hidden;
-  display: flex; align-items: flex-start; gap: 10px;
-  padding: 10px 6px 14px 14px;
+  display: flex; align-items: flex-start; gap: 8px;
+  padding: 8px 5px 13px 13px;
   animation: csRetApparait 160ms linear backwards;
 }
 .csRetNotif[data-type="succes"] { --csRetTon: var(--cs-succes); --csRetLueur: rgba(94, 234, 212, 0.8); }
@@ -115,7 +115,7 @@ const STYLES_RETOURS = `
   animation: csRetClignote 900ms step-end calc(var(--csRetCar) * 24ms + 120ms) 3;
 }
 @keyframes csRetClignote { 50% { opacity: 0; } }
-.csRetNotifTextes { margin-top: 6px; }
+.csRetNotifTextes { margin-top: 5px; }
 
 .csRetNotifFermer {
   min-width: 36px; min-height: 36px; flex-shrink: 0;
@@ -138,7 +138,7 @@ button.csRetNotifFermer:focus-visible { color: var(--cs-neon); filter: drop-shad
 .csRetNotif[data-fige] .csRetProgNotif { animation: none; scale: 0.62 1; }
 
 /* Vitrine : les quatre types à la largeur réelle, deux par rangée. */
-.csRetApercu { --l: 360px; display: grid; gap: 16px; max-width: calc(var(--l) * 2 + 16px); grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--l)), 1fr)); }
+.csRetApercu { --l: 360px; display: grid; gap: 13px; max-width: calc(var(--l) * 2 + 13px); grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--l)), 1fr)); }
 
 /* ---- Info-bulle ---- */
 .csRetIBulle { position: relative; display: inline-flex; align-items: center; }
@@ -159,7 +159,7 @@ button.csRetNotifFermer:focus-visible { color: var(--cs-neon); filter: drop-shad
 }
 .csRetIBulleCorps[data-placement="haut"] { bottom: calc(100% + 10px); }
 .csRetIBulleCorps[data-placement="bas"]  { top: calc(100% + 10px); }
-.csRetIBulleContenu { padding: 6px 14px; }
+.csRetIBulleContenu { padding: 5px 13px; }
 @keyframes csRetIBulleApparait { from { opacity: 0; } to { opacity: 1; } }
 
 /* ---- Progression : barre ---- */
@@ -201,7 +201,7 @@ button.csRetNotifFermer:focus-visible { color: var(--cs-neon); filter: drop-shad
   background: var(--cs-neon); box-shadow: 0 0 4px rgba(56, 189, 248, 0.7);
 }
 .csRetEtapeLabel {
-  margin-top: 10px; text-align: center; color: var(--cs-texte-3);
+  margin-top: 8px; text-align: center; color: var(--cs-texte-3);
   transition: color var(--cs-moyen) linear;
 }
 .csRetEtape[aria-current="step"] .csRetEtapeLabel { color: var(--cs-texte); }

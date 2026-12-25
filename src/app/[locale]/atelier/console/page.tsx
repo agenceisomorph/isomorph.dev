@@ -42,7 +42,7 @@ export default function AtelierConsolePage() {
       {/* Choix de la police des titres : fixe en haut à droite. */}
       <SelecteurPolice />
       {/* La barre fixe mesure 64 px : la page lui laisse la place. */}
-      <main className="pt-16">
+      <main className="pt-[64px]">
         <VitrineFondations />
         <VitrineActions />
         <VitrineNavigation />

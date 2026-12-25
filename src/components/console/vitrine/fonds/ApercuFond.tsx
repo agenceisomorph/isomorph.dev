@@ -32,12 +32,12 @@ const CSS = `
   display: grid;
   place-items: center;
   min-height: 560px;
-  padding: 72px 24px;
+  padding: 89px 21px;
   background: var(--cs-fond);
   overflow: hidden;
 }
 @media (max-width: 767px) {
-  .csFondApercu { min-height: 480px; padding: 56px 16px; }
+  .csFondApercu { min-height: 480px; padding: 55px 13px; }
 }
 .csFondCouche {
   position: absolute;
@@ -51,7 +51,7 @@ const CSS = `
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 21px;
   max-width: 640px;
   text-align: center;
 }
@@ -59,7 +59,7 @@ const CSS = `
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
+  gap: 13px;
   margin-top: 8px;
 }
 `;

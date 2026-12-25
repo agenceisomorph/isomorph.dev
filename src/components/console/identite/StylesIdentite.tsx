@@ -46,13 +46,13 @@ ${CSS_CURSEURS}
 @media (max-width: 1023.98px) {
   .csPolModule > .csVerre { background: #040a14; }
 }
-.csPolCorps { display: flex; flex-direction: column; gap: 6px; padding: 6px; }
-.csPolListe { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.csPolCorps { display: flex; flex-direction: column; gap: 5px; padding: 5px; }
+.csPolListe { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
 .csPolListe[hidden] { display: none; }
 
 .csPolBouton {
-  position: relative; isolation: isolate; display: flex; align-items: center; gap: 10px;
-  min-height: 44px; padding: 0 12px; text-align: left; color: var(--cs-texte);
+  position: relative; isolation: isolate; display: flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 13px; text-align: left; color: var(--cs-texte);
   background: none; border: 0; --cs-bord: rgba(125, 211, 252, 0.2);
 }
 .csPolBouton:focus-visible { outline: none; }
@@ -83,13 +83,13 @@ ${CSS_CURSEURS}
 .csPolFixe[data-ouvert] .csPolChevron { rotate: 180deg; }
 
 /* ---- Relevé : libellé fin souligné d'un filet, grands chiffres fins ---- */
-.csIdReleve { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 28px 40px; margin: 0; }
+.csIdReleve { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 34px 34px; margin: 0; }
 .csIdLibelle {
   text-transform: uppercase; letter-spacing: 0.24em; font-weight: 400;
   color: var(--rl-libelle, var(--cs-neon));
   padding-bottom: 8px; border-bottom: 1px solid var(--rl-filet, var(--cs-neon-doux));
 }
-.csIdValeur { margin: 14px 0 0; font-weight: 300; line-height: 1; color: var(--rl-valeur, var(--cs-texte)); font-variant-numeric: tabular-nums; }
+.csIdValeur { margin: 13px 0 0; font-weight: 300; line-height: 1; color: var(--rl-valeur, var(--cs-texte)); font-variant-numeric: tabular-nums; }
 .csIdValeur[data-ton="accent"] { color: var(--rl-accent, var(--cs-neon)); }
 .csIdValeur[data-ton="alerte"] { color: var(--rl-alerte, var(--cs-erreur)); }
 

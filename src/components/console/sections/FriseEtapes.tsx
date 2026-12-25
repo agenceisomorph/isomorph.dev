@@ -55,16 +55,16 @@ const STYLES_FRISE = `
 .csFriseInterieur {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 64px 24px;
+  padding: 55px 21px;
 }
 @media (min-width: 768px) {
-  .csFriseInterieur { padding: 96px 48px; }
+  .csFriseInterieur { padding: 89px 55px; }
 }
 
 /* En-tête */
 .csFriseEntete {
   max-width: 640px;
-  margin-bottom: 56px;
+  margin-bottom: 55px;
 }
 
 /* Enveloppe de la frise (ancre des lignes de connexion) */
@@ -86,18 +86,18 @@ const STYLES_FRISE = `
 }
 
 /* Bureau : un seul trait à la hauteur des diamants (numéro de 16 px,
-   écart de 10 px, demi-diamant de 4 px). Il part du premier diamant
+   écart de 8 px, demi-diamant de 4 px). Il part du premier diamant
    (4 px) et s'arrête au dernier (25 px après le début de la dernière
-   colonne : filet de 1 px, retrait de 20 px, demi-diamant). */
+   colonne : filet de 1 px, retrait de 21 px, demi-diamant). */
 .csFriseLigneH { display: none; }
 @media (min-width: 1024px) {
   .csFriseEtape:not(:last-child)::before { display: none; }
   .csFriseLigneH {
     display: block;
     position: absolute;
-    top: 29.5px;
+    top: 27.5px;
     left: 4px;
-    right: calc(100% / var(--frise-n, 4) - 25px);
+    right: calc(100% / var(--frise-n, 4) - 26px);
     height: 1px;
     background: var(--cs-neon);
     box-shadow: 0 0 6px rgba(56, 189, 248, 0.35);
@@ -129,9 +129,9 @@ const STYLES_FRISE = `
   display: grid;
   grid-template-columns: 24px 1fr;
   grid-template-rows: 16px auto;
-  column-gap: 20px;
-  row-gap: 6px;
-  padding-bottom: 40px;
+  column-gap: 21px;
+  row-gap: 5px;
+  padding-bottom: 34px;
 }
 .csFriseEtape:last-child { padding-bottom: 0; }
 
@@ -141,7 +141,7 @@ const STYLES_FRISE = `
     display: flex;
     flex-direction: column;
     padding-bottom: 0;
-    padding-left: 20px;
+    padding-left: 21px;
     /* Séparateur gauche : souligne la frontière entre étapes */
     border-left: 1px solid var(--cs-trait);
   }
@@ -162,8 +162,8 @@ const STYLES_FRISE = `
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
-    margin-bottom: 20px;
+    gap: 8px;
+    margin-bottom: 21px;
   }
   .csFriseIndicateur > .csFriseDiam { align-self: auto; }
   .csFriseIndicateur > .csFriseNum { order: -1; }

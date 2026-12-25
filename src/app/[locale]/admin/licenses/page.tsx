@@ -427,7 +427,7 @@ export default function AdminLicensesPage() {
                 aria-describedby={authError ? "auth-error" : undefined}
                 aria-invalid={authError}
                 className={cn(
-                  "w-full rounded-lg border bg-zinc-950 px-4 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-700 focus:outline-none focus:ring-2 focus:ring-violet-500 transition-colors duration-150",
+                  "w-full min-h-[42px] rounded-lg border bg-zinc-950 px-4 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-700 focus:outline-none focus:ring-2 focus:ring-violet-500 transition-colors duration-150",
                   authError ? "border-red-500/50" : "border-zinc-700"
                 )}
               />
@@ -440,7 +440,7 @@ export default function AdminLicensesPage() {
 
             <button
               type="submit"
-              className="w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-violet-500 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-900"
+              className="w-full min-h-[40px] rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-violet-500 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-900"
             >
               Accéder au dashboard
             </button>
@@ -538,7 +538,7 @@ export default function AdminLicensesPage() {
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="Rechercher par email ou clé..."
-          className="w-full max-w-md rounded-lg border border-zinc-700 bg-zinc-950 py-2.5 pl-9 pr-4 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:ring-2 focus:ring-violet-500 transition-colors duration-150"
+          className="w-full max-w-md min-h-[42px] rounded-lg border border-zinc-700 bg-zinc-950 py-2.5 pl-[calc(12px_+_16px_+_8px)] pr-4 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:ring-2 focus:ring-violet-500 transition-colors duration-150"
         />
       </div>
 

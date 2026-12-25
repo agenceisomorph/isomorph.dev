@@ -119,7 +119,7 @@ export function Case({
       </label>
 
       {erreur ? (
-        <p id={erreurId} role="alert" className="csChampMsgErreur mt-1 pl-8">
+        <p id={erreurId} role="alert" className="csChampMsgErreur mt-1 pl-[calc(20px_+_13px)]">
           <IconeErreur />
           {erreur}
         </p>

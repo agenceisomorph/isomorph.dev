@@ -34,6 +34,112 @@ body {
 }
 
 /* ------------------------------------------------------------------ */
+/* Échelle d'espacements : 2, 3, 5, 8, 13, 21, 34, 55, 89.             */
+/* Jamais par --spacing, qui règle aussi largeurs, hauteurs et icônes. */
+/* Convention : _docs/conventions/echelle-espacements.md (ISOMORPH).   */
+/* ------------------------------------------------------------------ */
+:root {
+  --pas-2_5: 8px;
+}
+/* Au doigt, 13 pour garder les cibles. */
+@media (pointer: coarse) {
+  :root {
+    --pas-2_5: 13px;
+  }
+}
+
+@theme inline {
+  --gap-0_5: 2px;
+  --gap-1: 5px;
+  --gap-1_5: 5px;
+  --gap-2: 8px;
+  --gap-2_5: var(--pas-2_5);
+  --gap-3: 13px;
+  --gap-3_5: 13px;
+  --gap-4: 13px;
+  --gap-5: 21px;
+  --gap-6: 21px;
+  --gap-7: 34px;
+  --gap-8: 34px;
+  --gap-9: 34px;
+  --gap-10: 34px;
+  --gap-11: 34px;
+  --gap-12: 55px;
+  --gap-14: 55px;
+  --gap-16: 55px;
+  --gap-20: 89px;
+  --gap-24: 89px;
+  --gap-28: 89px;
+  --gap-32: 89px;
+  --space-0_5: 2px;
+  --space-1: 5px;
+  --space-1_5: 5px;
+  --space-2: 8px;
+  --space-2_5: var(--pas-2_5);
+  --space-3: 13px;
+  --space-3_5: 13px;
+  --space-4: 13px;
+  --space-5: 21px;
+  --space-6: 21px;
+  --space-7: 34px;
+  --space-8: 34px;
+  --space-9: 34px;
+  --space-10: 34px;
+  --space-11: 34px;
+  --space-12: 55px;
+  --space-14: 55px;
+  --space-16: 55px;
+  --space-20: 89px;
+  --space-24: 89px;
+  --space-28: 89px;
+  --space-32: 89px;
+  --padding-0_5: 2px;
+  --padding-1: 5px;
+  --padding-1_5: 5px;
+  --padding-2: 8px;
+  --padding-2_5: var(--pas-2_5);
+  --padding-3: 13px;
+  --padding-3_5: 13px;
+  --padding-4: 13px;
+  --padding-5: 21px;
+  --padding-6: 21px;
+  --padding-7: 34px;
+  --padding-8: 34px;
+  --padding-9: 34px;
+  --padding-10: 34px;
+  --padding-11: 34px;
+  --padding-12: 55px;
+  --padding-14: 55px;
+  --padding-16: 55px;
+  --padding-20: 89px;
+  --padding-24: 89px;
+  --padding-28: 89px;
+  --padding-32: 89px;
+  --margin-0_5: 2px;
+  --margin-1: 5px;
+  --margin-1_5: 5px;
+  --margin-2: 8px;
+  --margin-2_5: var(--pas-2_5);
+  --margin-3: 13px;
+  --margin-3_5: 13px;
+  --margin-4: 13px;
+  --margin-5: 21px;
+  --margin-6: 21px;
+  --margin-7: 34px;
+  --margin-8: 34px;
+  --margin-9: 34px;
+  --margin-10: 34px;
+  --margin-11: 34px;
+  --margin-12: 55px;
+  --margin-14: 55px;
+  --margin-16: 55px;
+  --margin-20: 89px;
+  --margin-24: 89px;
+  --margin-28: 89px;
+  --margin-32: 89px;
+}
+
+/* ------------------------------------------------------------------ */
 /* Échelle typographique — classe unique, jamais de taille à la main.  */
 /* ------------------------------------------------------------------ */
 

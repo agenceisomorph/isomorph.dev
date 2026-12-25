@@ -130,7 +130,7 @@ export function SquelettesChargement({ nombre = 3, className = "" }: SquelettesC
               "--cs-c": `${coupe}px`,
               "--cs-clip": `polygon(${coupe}px 0, 100% 0, 100% calc(100% - ${coupe}px), calc(100% - ${coupe}px) 100%, 0 100%, 0 ${coupe}px)`,
               clipPath: `polygon(${coupe}px 0, 100% 0, 100% calc(100% - ${coupe}px), calc(100% - ${coupe}px) 100%, 0 100%, 0 ${coupe}px)`,
-              padding: "20px",
+              padding: "21px",
               minHeight: "140px",
             } as CSSProperties
           }

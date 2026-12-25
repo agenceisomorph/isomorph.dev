@@ -76,7 +76,7 @@ const STYLES_ARTICLES = `
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 20px;
+  padding: 21px;
   gap: 8px;
 }
 
@@ -110,8 +110,8 @@ const STYLES_ARTICLES = `
 /* Date : filet de séparation discret. */
 .csArtDate {
   color: var(--cs-texte-3);
-  margin-top: 4px;
-  padding-top: 12px;
+  margin-top: 5px;
+  padding-top: 13px;
   border-top: 1px solid var(--cs-trait);
 }
 
@@ -131,7 +131,7 @@ const STYLES_ARTICLES = `
   align-items: center;
   gap: 8px;
   height: 44px;
-  padding: 0 16px;
+  padding: 0 13px;
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -177,7 +177,7 @@ const STYLES_ARTICLES = `
 /* ===================== Grille ===================== */
 .csArtGrille {
   display: grid;
-  gap: 24px;
+  gap: 21px;
   grid-template-columns: 1fr;
 }
 @media (min-width: 640px) {
@@ -190,7 +190,7 @@ const STYLES_ARTICLES = `
 /* Etat vide. */
 .csArtVide {
   grid-column: 1 / -1;
-  padding: 48px 24px;
+  padding: 55px 21px;
   text-align: center;
   color: var(--cs-texte-3);
 }

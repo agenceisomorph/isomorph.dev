@@ -41,8 +41,8 @@ const STYLES_CONTENUS = `
 .csContBadge {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 3px 10px;
+  gap: 5px;
+  padding: 3px 8px;
   font-size: 0.6875rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -100,8 +100,8 @@ const STYLES_CONTENUS = `
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  padding: 18px 0;
-  gap: 16px;
+  padding: 21px 0;
+  gap: 13px;
   text-align: left;
   color: var(--cs-texte-2);
   background: transparent;
@@ -150,7 +150,7 @@ const STYLES_CONTENUS = `
 }
 .csContTableau caption {
   text-align: left;
-  padding-bottom: 12px;
+  padding-bottom: 13px;
   color: var(--cs-texte-3);
   font-size: 0.6875rem;
   font-weight: 600;
@@ -159,7 +159,7 @@ const STYLES_CONTENUS = `
 }
 .csContTableau th,
 .csContTableau td {
-  padding: 11px 16px;
+  padding: 13px 13px;
   text-align: left;
   border-bottom: 1px solid var(--cs-trait);
 }
@@ -183,7 +183,7 @@ const STYLES_CONTENUS = `
 .csContLecture {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
 }
 .csContLectureVal {
   display: flex;
@@ -248,7 +248,7 @@ li:first-child > .csContLigne::after { display: none; }
 /* ===================== Encadré ===================== */
 .csContEncadre {
   border-left: 2px solid var(--cs-neon);
-  padding: 16px 20px;
+  padding: 13px 21px;
   background: var(--cs-neon-voile);
   filter: drop-shadow(-3px 0 8px rgba(56, 189, 248, 0.3));
 }

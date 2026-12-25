@@ -13,7 +13,7 @@ export function CadreErreur({ children }: { children: ReactNode }) {
   return (
     <div data-atelier-console className="relative bg-(--cs-fond) text-white">
       <BarreConsole locale="fr" frPath="/" position="fixe" />
-      <main className="pt-16">
+      <main className="pt-[64px]">
         <StylesConsole />
         {children}
       </main>

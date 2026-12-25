@@ -16,13 +16,13 @@ const STYLES_SECTIONS = `
 /* ===================== Grille image + texte ===================== */
 .csSecGrille {
   display: grid;
-  gap: 40px;
+  gap: 34px;
   align-items: center;
 }
 @media (min-width: 768px) {
   .csSecGrille {
     grid-template-columns: 1fr 1fr;
-    gap: 64px;
+    gap: 55px;
   }
   .csSecGrille[data-inverse="true"] > .csSecCadreImg {
     order: 2;
@@ -50,13 +50,13 @@ const STYLES_SECTIONS = `
 /* ===================== Accordéon image ===================== */
 .csSecAccGrille {
   display: grid;
-  gap: 40px;
+  gap: 34px;
   align-items: start;
 }
 @media (min-width: 768px) {
   .csSecAccGrille {
     grid-template-columns: 1fr 1fr;
-    gap: 64px;
+    gap: 55px;
   }
 }
 
@@ -86,9 +86,9 @@ const STYLES_SECTIONS = `
   position: relative;
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 13px;
   width: 100%;
-  padding: 20px 0 20px 12px;
+  padding: 21px 0 21px 13px;
   text-align: left;
   background: transparent;
   border: none;
@@ -159,7 +159,7 @@ const STYLES_SECTIONS = `
   grid-template-columns: 44px 1fr;
   align-items: center;
   gap: 0 8px;
-  padding: 18px 0;
+  padding: 21px 0;
   border-bottom: 1px solid var(--cs-trait);
   text-decoration: none;
 }

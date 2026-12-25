@@ -88,7 +88,7 @@ const STYLES_COMPARAISON = `
 }
 .csCmpCaption {
   text-align: left;
-  padding-bottom: 14px;
+  padding-bottom: 13px;
   color: var(--cs-texte-3);
   font-size: 0.8125rem;
   font-weight: 600;
@@ -98,7 +98,7 @@ const STYLES_COMPARAISON = `
 
 /* En-tête colonnes */
 .csCmpTh {
-  padding: 10px 16px 12px;
+  padding: 8px 13px 13px;
   text-align: center;
   font-size: 0.8125rem;
   font-weight: 600;
@@ -153,7 +153,7 @@ const STYLES_COMPARAISON = `
 
 /* Cellule critère (th scope="row") */
 .csCmpCritere {
-  padding: 14px 20px 14px 0;
+  padding: 13px 21px 13px 0;
   text-align: left;
   color: var(--cs-texte-2);
   font-size: 1rem;
@@ -165,7 +165,7 @@ const STYLES_COMPARAISON = `
 
 /* Cellules de valeur (td) */
 .csCmpTd {
-  padding: 14px 16px;
+  padding: 13px 13px;
   text-align: center;
   vertical-align: top;
 }
@@ -217,9 +217,9 @@ const STYLES_COMPARAISON = `
   .csCmpTableau { min-width: 0; table-layout: fixed; }
   .csCmpThCritere { width: 36%; }
   .csCmpTh, .csCmpEtiquette { white-space: normal; letter-spacing: 0.03em; hyphens: auto; overflow-wrap: break-word; }
-  .csCmpTh { padding: 10px 6px 12px; }
-  .csCmpCritere { min-width: 0; padding-right: 10px; }
-  .csCmpTd { padding: 14px 6px; }
+  .csCmpTh { padding: 8px 5px 13px; }
+  .csCmpCritere { min-width: 0; padding-right: 8px; }
+  .csCmpTd { padding: 13px 5px; }
   .csCmpNote { max-width: none; }
 }
 

@@ -37,7 +37,7 @@ export default function ApercuAccordeon({ fr }: Props) {
               aria-expanded={ouvert === i}
               aria-controls={`apercu-acc-panneau-${i}`}
               onClick={() => setOuvert(ouvert === i ? null : i)}
-              className="type-body w-full flex items-center justify-between py-4 text-left hover:bg-gris-clair focus-visible:bg-gris-clair transition-colors duration-150 px-1"
+              className="type-body w-full flex items-center justify-between min-h-[58px] py-4 text-left hover:bg-gris-clair focus-visible:bg-gris-clair transition-colors duration-150 px-1"
             >
               <span className="text-noir">{item.question}</span>
               <svg

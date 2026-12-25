@@ -36,7 +36,7 @@ const STYLES_V3 = `
   max-width: 540px;
 }
 .csErr404V3Terminal {
-  padding: 20px 24px 28px;
+  padding: 21px 21px 34px;
 }
 .csErr404V3Fond {
   position: absolute;
@@ -89,7 +89,7 @@ const STYLES_V3 = `
 .csErr404V3Separateur {
   height: 1px;
   background: var(--cs-neon-doux);
-  margin: 16px 0;
+  margin: 13px 0;
 }
 @media (prefers-reduced-motion: reduce) {
   .csErr404V3Frappe  { animation: none; width: auto; }
