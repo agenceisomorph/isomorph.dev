@@ -103,8 +103,8 @@ export default async function DesignSystemPage({ params }: PageProps) {
         </h2>
         <p className="type-body text-gris mb-6 max-w-xl">
           {fr
-            ? "Tailwind 4 par défaut (multiples de 4 px). Classes utilitaires standard : p-4, gap-6, py-12, etc."
-            : "Tailwind 4 defaults (multiples of 4 px). Standard utility classes: p-4, gap-6, py-12, etc."}
+            ? "Une seule suite : 2, 3, 5, 8, 13, 21, 34, 55, 89 px. Classes utilitaires : p-4, gap-6, py-12, etc."
+            : "A single scale: 2, 3, 5, 8, 13, 21, 34, 55, 89 px. Utility classes: p-4, gap-6, py-12, etc."}
         </p>
         <ul role="list" className="divide-y divide-[var(--trait)]">
           {ESPACEMENT.map((e) => (
