@@ -71,7 +71,7 @@ const STYLES = `
   height: 44px; padding: 0 var(--cs-nav-pad); white-space: nowrap; cursor: pointer;
   color: var(--cs-texte-2); transition: color var(--cs-rapide) linear;
 }
-@media (min-width: 1280px) { .csNavLien { --cs-nav-pad: 14px; } }
+@media (min-width: 1280px) { .csNavLien { --cs-nav-pad: 13px; } }
 .csNavLien:hover, .csNavLien[aria-expanded="true"], .csNavLien[aria-current="page"] { color: var(--cs-texte); }
 .csNavLien:focus-visible { color: var(--cs-texte); }
 /* Trait qui s'allonge sous le libellé au survol. */
@@ -137,7 +137,7 @@ const STYLES = `
 
 /* Titre de colonne. */
 .csNavTitre {
-  display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
   color: var(--cs-neon); transition: color var(--cs-rapide) linear;
 }
 a.csNavTitre:hover { color: var(--cs-texte); }
@@ -145,8 +145,8 @@ a.csNavTitre:hover { color: var(--cs-texte); }
 
 /* Ligne d'élément : barre néon à gauche et fond dégradé, comme la console du hero. */
 .csNavLigne {
-  position: relative; display: flex; align-items: center; gap: 10px;
-  min-height: 44px; padding: 8px 12px 8px 16px; color: var(--cs-texte);
+  position: relative; display: flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 8px 13px 8px 13px; color: var(--cs-texte);
   background: linear-gradient(90deg, rgba(56, 189, 248, 0.16), rgba(56, 189, 248, 0) 80%) no-repeat;
   background-size: 0% 100%;
   transition: background-size 280ms ease-out;
@@ -196,7 +196,7 @@ button.csNavBurger:is(:hover, :focus-visible) { --cs-bord: var(--cs-neon); }
 /* Entrée numérotée du menu burger. */
 .csNavEntree {
   position: relative; display: grid; grid-template-columns: 36px minmax(0, 1fr) 24px; align-items: center; column-gap: 8px;
-  width: 100%; min-height: 56px; padding: 8px 12px 8px 16px; text-align: left; cursor: pointer; color: var(--cs-texte);
+  width: 100%; min-height: 56px; padding: 8px 13px 8px 13px; text-align: left; cursor: pointer; color: var(--cs-texte);
   background: linear-gradient(90deg, rgba(56, 189, 248, 0.16), rgba(56, 189, 248, 0) 80%) no-repeat;
   background-size: 0% 100%;
   transition: background-size 280ms ease-out;
@@ -211,7 +211,7 @@ button.csNavBurger:is(:hover, :focus-visible) { --cs-bord: var(--cs-neon); }
 .csNavEntree[data-scinde] { grid-template-columns: 36px minmax(0, 1fr); }
 /* Filet entre deux rangées. */
 .csNavRangee { position: relative; }
-.csNavRangee + .csNavRangee::before { content: ""; position: absolute; top: 0; left: 16px; right: 12px; height: 1px; background: rgba(255, 255, 255, 0.07); }
+.csNavRangee + .csNavRangee::before { content: ""; position: absolute; top: 0; left: 13px; right: 13px; height: 1px; background: rgba(255, 255, 255, 0.07); }
 .csNavBascule {
   display: inline-flex; align-items: center; justify-content: center; width: 56px; flex-shrink: 0;
   cursor: pointer; color: var(--cs-neon); transition: background-color var(--cs-rapide) linear;
@@ -236,7 +236,7 @@ button.csNavBurger:is(:hover, :focus-visible) { --cs-bord: var(--cs-neon); }
 /* ---------- Onglets ---------- */
 .csNavOngletsCadre { position: relative; }
 .csNavOnglet {
-  position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px;
+  position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 8px 13px;
   cursor: pointer; color: var(--cs-texte-3); border-bottom: 1px solid rgba(125, 211, 252, 0.2);
   transition: color var(--cs-rapide) linear;
 }
@@ -264,7 +264,7 @@ button.csNavBurger:is(:hover, :focus-visible) { --cs-bord: var(--cs-neon); }
 .csNavOngletPanneau:focus-visible::before { opacity: 1; }
 
 /* ---------- Fil d'Ariane ---------- */
-.csNavAriane > li { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.csNavAriane > li { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
 .csNavSep {
   display: inline-block; flex-shrink: 0; width: 1px; height: 12px; rotate: 24deg;
   background: var(--cs-neon); opacity: 0.55; box-shadow: 0 0 4px rgba(56, 189, 248, 0.8);
@@ -286,7 +286,7 @@ button.csNavBurger:is(:hover, :focus-visible) { --cs-bord: var(--cs-neon); }
 /* ---------- Pagination ---------- */
 .csNavPage {
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-width: 44px; height: 44px; padding: 0 12px; color: var(--cs-texte);
+  min-width: 44px; height: 44px; padding: 0 13px; color: var(--cs-texte);
   font-variant-numeric: tabular-nums; transition: color var(--cs-rapide) linear;
 }
 .csNavPageFond { position: absolute; inset: 0; z-index: -1; clip-path: var(--cs-clip); background-color: rgba(56, 189, 248, 0.04); transition: background-color var(--cs-rapide) linear; }

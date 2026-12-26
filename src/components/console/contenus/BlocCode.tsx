@@ -58,7 +58,7 @@ const STYLES_CODE = `
   min-width: 0;
   display: flex;
   align-items: center;
-  padding: 0 12px 0 16px;
+  padding: 0 13px 0 13px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -76,11 +76,11 @@ const STYLES_CODE = `
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 5px;
   min-width: 44px;
   height: 100%;
   min-height: 44px;
-  padding: 0 14px;
+  padding: 0 13px;
   background: transparent;
   border: none;
   border-left: 1px solid var(--cs-trait);
@@ -109,7 +109,7 @@ const STYLES_CODE = `
 /* Le pre ne génère pas de margin, le padding donne l'espacement interne. */
 .csCodePre {
   margin: 0;
-  padding: 16px;
+  padding: 13px;
   tab-size: 2;
 }
 
@@ -117,7 +117,7 @@ const STYLES_CODE = `
 .csCodeInvite {
   color: var(--cs-neon);
   user-select: none;
-  padding-right: 10px;
+  padding-right: 8px;
 }
 
 /* Variante "fichier" avec numéros de ligne : structure en tableau CSS
@@ -133,7 +133,7 @@ const STYLES_CODE = `
 .csCodeNumCell {
   display: table-cell;
   text-align: right;
-  padding-right: 20px;
+  padding-right: 21px;
   color: var(--cs-texte-3);
   user-select: none;
   vertical-align: top;

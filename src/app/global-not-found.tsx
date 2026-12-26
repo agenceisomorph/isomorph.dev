@@ -33,7 +33,7 @@ export default function GlobalNotFound() {
           style={{ background: "var(--cs-fond)", color: "var(--cs-texte)" }}
         >
           <BarreIsomorphDev />
-          <main id="main-content" className="flex-1 pt-16" tabIndex={-1}>
+          <main id="main-content" className="flex-1 pt-[64px]" tabIndex={-1}>
             <StylesConsole />
             <Introuvable />
           </main>

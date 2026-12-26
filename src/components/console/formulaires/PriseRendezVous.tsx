@@ -50,7 +50,7 @@ const etatInitial: EtatRdv = { success: false };
 
 const STYLES_LOCAL = `
 /* Grille du calendrier */
-.rdvGrille { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.rdvGrille { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
 
 /* Case de jour */
 .rdvCase {
@@ -148,8 +148,8 @@ const STYLES_LOCAL = `
 
 /* Indisponible : état agenda non connecté */
 .rdvIndispo {
-  display: flex; flex-direction: column; align-items: center; gap: 12px;
-  text-align: center; padding: 3rem 1.5rem;
+  display: flex; flex-direction: column; align-items: center; gap: 13px;
+  text-align: center; padding: 55px 21px;
 }
 
 /* Mouvement réduit */

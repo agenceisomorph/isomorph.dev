@@ -19,7 +19,7 @@ const STYLES = `
 
 /* ===================== Corps d'article ===================== */
 /* Tous les enfants directs sont espacés de 24 px via flex-col + gap. */
-.csPagCorps { display: flex; flex-direction: column; gap: 24px; }
+.csPagCorps { display: flex; flex-direction: column; gap: 21px; }
 
 /* Paragraphes : interlignage confortable pour la lecture longue. */
 .csPagCorps p { line-height: 1.8; color: rgba(255,255,255,0.72); }
@@ -30,8 +30,8 @@ const STYLES = `
 
 /* Intertitres h2 dans le corps : trait discret dessous. */
 .csPagCorps h2 {
-  margin-top: 48px;
-  padding-bottom: 12px;
+  margin-top: 55px;
+  padding-bottom: 13px;
   border-bottom: 1px solid rgba(255,255,255,0.07);
 }
 .csPagCorps h2:first-child { margin-top: 0; }
@@ -41,7 +41,7 @@ const STYLES = `
 
 /* Code en ligne : chasse fixe à 0,875 em pour suivre le corps sans paraître plus gros. */
 .csPagCorps :not(pre) > code {
-  padding: 1px 6px;
+  padding: 1px 5px;
   border: 1px solid rgba(125,211,252,0.16);
   background: rgba(125,211,252,0.06);
   font-family: var(--font-geist-mono), ui-monospace, monospace;
@@ -52,7 +52,7 @@ const STYLES = `
 
 /* ===================== Citation (blockquote) ===================== */
 .csPagCitation {
-  padding: 20px 24px;
+  padding: 21px 21px;
   border-left: 2px solid var(--cs-neon);
   background: var(--cs-neon-voile);
   font-style: italic;
@@ -67,7 +67,7 @@ const STYLES = `
 /* ===================== Image habillée (FigureArticle) ===================== */
 /* Passe-partout de verre de 6 px ; l'image garde la coupe du panneau, moins le retrait. */
 .csPagFig { margin: 8px 0; }
-.csPagFigCadre { padding: 6px; }
+.csPagFigCadre { padding: 5px; }
 .csPagFigImg {
   position: relative; overflow: hidden;
   clip-path: polygon(calc(var(--cs-c) - 4px) 0, 100% 0, 100% calc(100% - var(--cs-c) + 4px), calc(100% - var(--cs-c) + 4px) 100%, 0 100%, 0 calc(var(--cs-c) - 4px));
@@ -84,8 +84,8 @@ const STYLES = `
 /* ===================== Séparateur auteur (haut colonne) ===================== */
 .csPagAuteurLigne {
   border-bottom: 1px solid rgba(255,255,255,0.07);
-  padding-bottom: 24px;
-  margin-bottom: 32px;
+  padding-bottom: 21px;
+  margin-bottom: 34px;
 }
 
 /* ===================== Sommaire de lecture ===================== */
@@ -100,7 +100,7 @@ const STYLES = `
 .csPagSomItem {
   display: block;
   min-height: 44px;
-  padding: 8px 0 8px 12px;
+  padding: 8px 0 8px 13px;
   line-height: 1.4;
   color: rgba(255,255,255,0.38);
   text-decoration: none;
@@ -122,7 +122,7 @@ const STYLES = `
 .csPagArticleHero {
   display: flex;
   flex-direction: column-reverse;
-  gap: 28px;
+  gap: 34px;
 }
 .csPagArticleImg {
   position: relative;
@@ -132,7 +132,7 @@ const STYLES = `
 }
 /* Bureau : image à droite, 340 px, 4/3. */
 @media (min-width: 1024px) {
-  .csPagArticleHero { flex-direction: row; align-items: flex-start; gap: 56px; }
+  .csPagArticleHero { flex-direction: row; align-items: flex-start; gap: 55px; }
   .csPagArticleImg { width: 340px; flex-shrink: 0; aspect-ratio: 4 / 3; }
 }
 
@@ -141,8 +141,8 @@ const STYLES = `
 .csPagFiche { overflow: hidden; }
 .csPagFicheLigne {
   display: grid;
-  gap: 4px;
-  padding: 14px 20px;
+  gap: 5px;
+  padding: 13px 21px;
   border-bottom: 1px solid rgba(255,255,255,0.06);
 }
 .csPagFicheLigne:last-child { border-bottom: none; }

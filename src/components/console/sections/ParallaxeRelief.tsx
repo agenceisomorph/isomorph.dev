@@ -108,10 +108,10 @@ const STYLES = `
   position: relative;
   z-index: 2;
   width: 100%;
-  padding-block: 64px;
+  padding-block: 55px;
 }
 @media (min-width: 768px) {
-  .csPxContenu { padding-block: 112px; }
+  .csPxContenu { padding-block: 89px; }
 }
 
 /* Strates : le lointain traîne, le premier plan file. */

@@ -236,7 +236,7 @@ export default function CheckoutButton({
             <button
               type="button"
               onClick={fermer}
-              className="shrink-0 rounded-xl border border-gray-300 bg-white px-4 py-2.5
+              className="shrink-0 rounded-xl border border-gray-300 bg-white min-h-[42px] px-4 py-2.5
                 text-sm font-semibold text-gray-700
                 hover:border-gray-400 hover:bg-gray-50
                 transition-colors duration-150"

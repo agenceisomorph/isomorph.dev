@@ -339,7 +339,7 @@ export function PageService({ data }: { data: PageServiceData }) {
       {/* Sélecteur de police : fixe en haut à droite, atteint au clavier juste après la barre. */}
       <SelecteurPolice />
 
-      <main className="pt-16">
+      <main className="pt-[64px]">
         <StylesConsole />
         <StylesPages />
 

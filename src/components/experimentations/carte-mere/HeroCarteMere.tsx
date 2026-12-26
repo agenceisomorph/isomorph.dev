@@ -230,7 +230,7 @@ export function HeroCarteMere() {
       {/* Bouton pause -- RGAA 13.8 */}
       <button
         type="button"
-        className="hcm-pause absolute bottom-4 right-4 z-50 rounded-sm border border-[rgba(125,211,252,0.25)] bg-[#020a12]/80 px-3 py-1.5 text-[#7dd3fc] backdrop-blur-sm transition-colors hover:border-[rgba(125,211,252,0.6)]"
+        className="hcm-pause absolute bottom-4 right-4 z-50 rounded-sm border border-[rgba(125,211,252,0.25)] bg-[#020a12]/80 min-h-[29px] px-3 py-1.5 text-[#7dd3fc] backdrop-blur-sm transition-colors hover:border-[rgba(125,211,252,0.6)]"
         onClick={() => setEnPause((p) => !p)}
         aria-label={enPause ? "Reprendre l'animation" : "Mettre en pause l'animation"}
       >

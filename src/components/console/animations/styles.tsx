@@ -353,13 +353,13 @@ ${v("ct-transmission")} .csBouton[data-variante="principal"] .csBoutonFond::afte
   align-items: center;
   justify-content: flex-end;
   gap: 8px;
-  padding: 10px 0 14px;
+  padding: 8px 0 13px;
 }
 
 .csAppVariantes {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 5px;
   flex: 1;
   justify-content: flex-end;
 }
@@ -370,9 +370,9 @@ ${v("ct-transmission")} .csBouton[data-variante="principal"] .csBoutonFond::afte
   isolation: isolate;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
   height: 44px;
-  padding: 0 14px;
+  padding: 0 13px;
   background: rgba(14, 30, 50, 0.72);
   border: none;
   cursor: pointer;

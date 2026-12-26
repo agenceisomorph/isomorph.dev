@@ -215,7 +215,7 @@ function ContenuBurger({ locale = "fr", cheminCourant, liens, appel, langue, fer
             <Plus />
           </button>
         )}
-        <div id={idRegion} hidden={!deplie} className="pb-3 pl-11 pr-3">
+        <div id={idRegion} hidden={!deplie} className="pb-3 pl-[calc(36px_+_8px)] pr-3">
           <ul role="list" aria-labelledby={idTitre} className="csNavFlash">
             {col.lignes.map(ligne)}
           </ul>
@@ -281,7 +281,7 @@ function ContenuBurger({ locale = "fr", cheminCourant, liens, appel, langue, fer
 
       <div
         className="shrink-0 border-t border-(--cs-neon-doux) px-4 pt-4 md:px-6"
-        style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}
+        style={{ paddingBottom: "max(13px, env(safe-area-inset-bottom))" }}
       >
         <div className="mx-auto flex max-w-[1280px] flex-col gap-3">
           {langue ? <div className="flex justify-center">{langue}</div> : null}

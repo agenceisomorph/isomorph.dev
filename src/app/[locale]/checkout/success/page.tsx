@@ -142,7 +142,7 @@ export default async function CheckoutSuccessPage({
         <p className="text-zinc-500 mb-8">{errorMessage}</p>
         <a
           href="mailto:contact@isomorph.fr"
-          className="inline-flex items-center gap-2 rounded-lg bg-violet-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-violet-500 transition-colors duration-150"
+          className="inline-flex items-center gap-2 min-h-[40px] rounded-lg bg-violet-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-violet-500 transition-colors duration-150"
         >
           {t("contactSupport")}
           <ArrowRight size={16} aria-hidden="true" />
@@ -242,14 +242,14 @@ export default async function CheckoutSuccessPage({
           href="https://github.com/isomorph-agency/strapi-plugin-comments"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex-1 inline-flex items-center justify-center gap-2 rounded-lg bg-violet-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-violet-500 transition-colors duration-150"
+          className="flex-1 inline-flex items-center justify-center gap-2 min-h-[40px] rounded-lg bg-violet-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-violet-500 transition-colors duration-150"
         >
           <BookOpen size={16} aria-hidden="true" />
           {t("readDocs")}
         </a>
         <Link
           href="/plugins/strapi-comments"
-          className="flex-1 inline-flex items-center justify-center gap-2 rounded-lg border border-zinc-700 px-5 py-2.5 text-sm font-semibold text-zinc-300 hover:border-zinc-500 hover:text-zinc-100 transition-colors duration-150"
+          className="flex-1 inline-flex items-center justify-center gap-2 min-h-[42px] rounded-lg border border-zinc-700 px-5 py-2.5 text-sm font-semibold text-zinc-300 hover:border-zinc-500 hover:text-zinc-100 transition-colors duration-150"
         >
           {t("backToPlugin")}
           <ArrowRight size={16} aria-hidden="true" />

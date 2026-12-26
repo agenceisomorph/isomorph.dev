@@ -74,7 +74,7 @@ const STYLES_CARROUSELS = `
 .csCarSliImLegende {
   position: absolute;
   bottom: 0; left: 0; right: 0;
-  padding: 32px 20px 16px;
+  padding: 34px 21px 13px;
   background: linear-gradient(transparent, rgba(2, 6, 13, 0.82));
 }
 /* Compteur façon instrument : « 02 / 05 ». */
@@ -101,7 +101,7 @@ const STYLES_CARROUSELS = `
 /* Plusieurs cartes côte à côte (format 9:16). Sur téléphone, une seule
    carte occupe toute la largeur. Sur grand écran, trois sont visibles. */
 .csCarStoPiste {
-  gap: 12px;
+  gap: 13px;
 }
 /* La diapositive porte la largeur dans la piste : toute la zone sur
    téléphone, 240 px ailleurs. */
@@ -148,7 +148,7 @@ const STYLES_CARROUSELS = `
 .csCarStoAuteur {
   position: absolute;
   bottom: 0; left: 0; right: 0;
-  padding: 48px 14px 14px;
+  padding: 55px 13px 13px;
   background: linear-gradient(transparent, rgba(2, 6, 13, 0.9));
 }
 /* Barre de durée en haut de la carte story. */
@@ -170,7 +170,7 @@ const STYLES_CARROUSELS = `
 .csCarAvisGrille {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  gap: 13px;
 }
 @media (max-width: 767px) {
   .csCarAvisGrille {
@@ -179,7 +179,7 @@ const STYLES_CARROUSELS = `
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
-    gap: 12px;
+    gap: 13px;
   }
   .csCarAvisGrille::-webkit-scrollbar { display: none; }
 }
@@ -192,13 +192,13 @@ const STYLES_CARROUSELS = `
 .csCarAvisCarte {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 20px;
+  gap: 13px;
+  padding: 21px;
 }
 /* Note en segments néon. */
 .csCarAvisNote {
   display: flex;
-  gap: 4px;
+  gap: 5px;
   align-items: center;
 }
 .csCarAvisSegment {
@@ -219,7 +219,7 @@ const STYLES_CARROUSELS = `
 /* Auteur. */
 .csCarAvisSignature {
   border-top: 1px solid var(--cs-trait);
-  padding-top: 12px;
+  padding-top: 13px;
 }
 
 /* ===== Mouvement réduit ===== */

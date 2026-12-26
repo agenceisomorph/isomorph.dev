@@ -34,7 +34,7 @@ const STYLES = `
   position: relative; z-index: 1; display: block; width: 100%;
   background: transparent; color: var(--cs-texte);
   font-size: 1rem; font-family: inherit; line-height: 1.5;
-  padding: 12px 14px; min-height: 48px;
+  padding: 13px 13px; min-height: 48px;
   outline: none; border: none;
   caret-color: var(--cs-neon);
   clip-path: var(--cs-clip);
@@ -53,7 +53,7 @@ const STYLES = `
 textarea.csChampInput {
   min-height: 120px;
   resize: vertical;
-  padding-bottom: 28px;
+  padding-bottom: 34px;
 }
 
 /* Compteur de caractères */
@@ -66,10 +66,10 @@ textarea.csChampInput {
 
 /* Message d'erreur */
 .csChampMsgErreur {
-  display: flex; align-items: flex-start; gap: 6px;
+  display: flex; align-items: flex-start; gap: 5px;
   color: var(--cs-erreur);
   font-size: 0.8125rem; font-family: inherit; line-height: 1.4;
-  margin-top: 6px;
+  margin-top: 5px;
 }
 
 /* =====================================================
@@ -83,7 +83,7 @@ textarea.csChampInput {
   display: flex; align-items: center; justify-content: space-between;
   position: relative; z-index: 1;
   width: 100%; min-height: 48px;
-  padding: 0 14px;
+  padding: 0 13px;
   background: transparent; border: none; outline: none;
   color: var(--cs-texte); font-size: 1rem; font-family: inherit;
   text-align: left; cursor: pointer;
@@ -130,10 +130,10 @@ textarea.csChampInput {
   }
 }
 
-.csListeMenu { list-style: none; padding: 6px 0; margin: 0; outline: none; }
+.csListeMenu { list-style: none; padding: 5px 0; margin: 0; outline: none; }
 .csListeOption {
   display: flex; align-items: center; justify-content: space-between;
-  padding: 10px 14px; min-height: 44px;
+  padding: 8px 13px; min-height: 44px;
   color: var(--cs-texte-2); font-size: 1rem; font-family: inherit;
   cursor: pointer;
   transition: background-color var(--cs-rapide) linear, color var(--cs-rapide) linear;
@@ -147,7 +147,7 @@ textarea.csChampInput {
    ===================================================== */
 
 .csCaseWrap {
-  position: relative; display: flex; align-items: flex-start; gap: 12px;
+  position: relative; display: flex; align-items: flex-start; gap: 13px;
   min-height: 44px; cursor: pointer;
 }
 .csCaseWrap[data-desactive="true"] { opacity: 0.42; cursor: not-allowed; }
@@ -193,7 +193,7 @@ textarea.csChampInput {
    ===================================================== */
 
 .csRadioWrap {
-  position: relative; display: flex; align-items: center; gap: 12px;
+  position: relative; display: flex; align-items: center; gap: 13px;
   min-height: 44px; cursor: pointer;
 }
 .csRadioWrap[data-desactive="true"] { opacity: 0.42; cursor: not-allowed; }
@@ -233,7 +233,7 @@ textarea.csChampInput {
    ===================================================== */
 
 .csInterrupteurBouton {
-  display: inline-flex; align-items: center; gap: 12px;
+  display: inline-flex; align-items: center; gap: 13px;
   cursor: pointer; background: transparent; border: none; padding: 2px 0; outline: none;
   font-family: inherit; font-size: 1rem; color: var(--cs-texte);
   min-height: 44px; text-align: left;

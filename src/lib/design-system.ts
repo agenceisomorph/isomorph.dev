@@ -55,16 +55,14 @@ export interface EchelleEspace {
 }
 
 export const ESPACEMENT: EchelleEspace[] = [
-  { valeur: "1", px: "4 px", usage: "Espace interne minimal (icône + libellé)" },
-  { valeur: "2", px: "8 px", usage: "Espace interne compact" },
-  { valeur: "3", px: "12 px", usage: "Padding d'étiquette" },
-  { valeur: "4", px: "16 px", usage: "Padding de carte, gouttière mobile" },
-  { valeur: "6", px: "24 px", usage: "Padding de section mobile" },
-  { valeur: "8", px: "32 px", usage: "Espacement entre sections" },
-  { valeur: "12", px: "48 px", usage: "Padding de section tablet" },
-  { valeur: "16", px: "64 px", usage: "Padding de section desktop" },
-  { valeur: "24", px: "96 px", usage: "Espacement hero" },
-  { valeur: "32", px: "128 px", usage: "Espacement hero desktop" },
+  { valeur: "0.5", px: "2 px", usage: "Filet d'air entre deux éléments collés" },
+  { valeur: "1", px: "5 px", usage: "Espace interne minimal (icône + libellé)" },
+  { valeur: "2", px: "8 px", usage: "Entre deux petits éléments" },
+  { valeur: "4", px: "13 px", usage: "Entre deux groupes, padding de carte, gouttière mobile" },
+  { valeur: "6", px: "21 px", usage: "Padding de section mobile" },
+  { valeur: "8", px: "34 px", usage: "Entre les grandes zones" },
+  { valeur: "12", px: "55 px", usage: "Padding de section" },
+  { valeur: "24", px: "89 px", usage: "Espacement hero" },
 ];
 
 /* ------------------------------------------------------------------ */

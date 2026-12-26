@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ExternalLink, Mail, Globe, Github } from "lucide-react";
 
 /**
@@ -147,6 +147,9 @@ function AboutContent() {
   );
 }
 
-export default function AboutPage() {
+export default async function AboutPage({ params }: PageProps) {
+  const { locale } = await params;
+  // Requise en next-intl v4 pour la génération statique.
+  setRequestLocale(locale);
   return <AboutContent />;
 }

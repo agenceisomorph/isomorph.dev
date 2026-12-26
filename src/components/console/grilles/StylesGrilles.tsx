@@ -16,7 +16,7 @@ const STYLES_GRILLES = `
 /* ==================== Bento ==================== */
 .csGriBento {
   display: grid;
-  gap: 10px;
+  gap: 8px;
   grid-template-columns: 1fr;
 }
 
@@ -33,14 +33,14 @@ const STYLES_GRILLES = `
 .csGriBentoLien {
   display: flex;
   flex-direction: column;
-  padding: 22px 24px;
+  padding: 21px 21px;
   text-decoration: none;
   width: 100%;
   height: 100%;
   min-height: 160px;
 }
 
-.csGriBentoGrande .csGriBentoLien { padding: 28px 32px; }
+.csGriBentoGrande .csGriBentoLien { padding: 34px 34px; }
 
 /* Numéro de case en repère discret. */
 .csGriBentoIdx {
@@ -56,11 +56,11 @@ const STYLES_GRILLES = `
 
 /* Sous-liste de services dans la grande case. */
 .csGriBentoSubliste {
-  margin-top: 16px;
+  margin-top: 13px;
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 8px;
   list-style: none;
   padding: 0;
 }
@@ -68,7 +68,7 @@ const STYLES_GRILLES = `
 .csGriBentoSousItem {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-size: 0.8125rem;
   font-weight: 600;
   color: var(--cs-texte-3);
@@ -118,7 +118,7 @@ const STYLES_GRILLES = `
 }
 
 @media (min-width: 1024px) {
-  .csGriExpl { grid-template-columns: 340px 1fr; gap: 12px; }
+  .csGriExpl { grid-template-columns: 340px 1fr; gap: 13px; }
 }
 
 /* Panneau de liste gauche. */
@@ -134,7 +134,7 @@ const STYLES_GRILLES = `
 
 /* Séparateur de famille. */
 .csGriExplFamille {
-  padding: 20px 20px 8px;
+  padding: 21px 21px 8px;
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -143,15 +143,16 @@ const STYLES_GRILLES = `
   filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.5));
 }
 
-.csGriExplListe > li:first-child .csGriExplFamille { padding-top: 14px; }
+.csGriExplListe > li:first-child .csGriExplFamille { padding-top: 13px; }
 
 /* Bouton d'item : aussi un lien (a) sur desktop. */
 .csGriExplBtn {
   width: 100%;
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 11px 20px;
+  gap: 13px;
+  padding: 8px 21px;
+  min-height: 44px;
   background: none;
   border: none;
   cursor: pointer;
@@ -219,7 +220,7 @@ const STYLES_GRILLES = `
 /* Description mobile : toujours visible sous chaque item sur petit écran. */
 .csGriExplDescMobile {
   display: block;
-  padding: 0 20px 12px 50px;
+  padding: 0 21px 13px calc(21px + 18px + 13px);
   font-size: 1rem;
   font-weight: 400;
   color: var(--cs-texte-3);
@@ -232,8 +233,8 @@ const STYLES_GRILLES = `
 .csGriExplReleve {
   display: none;
   flex-direction: column;
-  gap: 14px;
-  padding: 28px 32px;
+  gap: 13px;
+  padding: 34px 34px;
 }
 
 @media (min-width: 1024px) { .csGriExplReleve { display: flex; } }
@@ -242,7 +243,7 @@ const STYLES_GRILLES = `
 .csGriExplReleveBtn {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   text-decoration: none;
   color: var(--cs-neon);
   font-size: 1rem;
@@ -265,22 +266,22 @@ const STYLES_GRILLES = `
 .csGriExplFilet {
   height: 1px;
   background: linear-gradient(90deg, var(--cs-neon-doux), transparent 80%);
-  margin-bottom: 4px;
+  margin-bottom: 5px;
 }
 
 /* ==================== KPI ==================== */
 .csGriKpi {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
 
 .csGriKpiItem {
   flex: 1 1 160px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 20px 22px;
+  gap: 8px;
+  padding: 21px 21px;
   opacity: 0;
   animation: csAllume 560ms ease-out forwards;
 }
@@ -314,8 +315,8 @@ const STYLES_GRILLES = `
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 22px;
-  padding: 80px 24px;
+  gap: 21px;
+  padding: 89px 21px;
   text-align: center;
 }
 
@@ -351,7 +352,7 @@ const STYLES_GRILLES = `
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
+  gap: 13px;
   margin-top: 8px;
 }
 

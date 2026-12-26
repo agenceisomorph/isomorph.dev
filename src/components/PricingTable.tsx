@@ -45,7 +45,7 @@ function PricingTier({
   locale = "fr",
 }: TierProps) {
   const ctaClassName = cn(
-    "mb-8 inline-flex w-full items-center justify-center rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-150",
+    "mb-8 inline-flex w-full items-center justify-center min-h-[40px] rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-150",
     isFeatured
       ? "bg-gradient-to-r from-violet-600 to-indigo-600 text-white hover:from-violet-500 hover:to-indigo-500 shadow-sm hover:shadow-md"
       : "border border-gray-300 bg-white text-gray-700 hover:border-gray-400 hover:bg-gray-50"

@@ -144,11 +144,11 @@ const STYLES = `
 /* Boutons. */
 .csBouton {
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
-  gap: 12px; white-space: nowrap; font-weight: 600; letter-spacing: 0.01em;
+  gap: 13px; white-space: nowrap; font-weight: 600; letter-spacing: 0.01em;
   transition: filter var(--cs-moyen) var(--cs-ease), translate var(--cs-rapide) var(--cs-ease);
 }
-.csBouton[data-taille="m"] { height: 48px; padding: 0 22px 0 24px; font-size: 15px; }
-.csBouton[data-taille="l"] { height: 56px; padding: 0 26px 0 30px; font-size: 16px; }
+.csBouton[data-taille="m"] { height: 48px; padding: 0 21px; font-size: 15px; }
+.csBouton[data-taille="l"] { height: 56px; padding: 0 34px 0 34px; font-size: 16px; }
 .csBouton:active { translate: 0 1px; }
 .csBouton[aria-disabled="true"] { opacity: 0.42; pointer-events: none; }
 .csBoutonFond { position: absolute; inset: 0; z-index: -1; clip-path: var(--cs-clip); overflow: hidden; transition: background-color var(--cs-rapide) linear; }
@@ -179,9 +179,9 @@ const STYLES = `
 .csBouton[data-variante="secondaire"]:is(:hover, :focus-visible) .csBoutonFond { background: var(--cs-neon-voile); }
 
 /* CTA variante 2 : lien d'instrument, un repère et un trait qui s'allonge. */
-.csBouton[data-variante="tertiaire"] { height: auto; padding: 6px 2px; gap: 10px; color: var(--cs-texte); }
+.csBouton[data-variante="tertiaire"] { height: auto; min-height: 35px; padding: 5px 2px; gap: 8px; color: var(--cs-texte); }
 .csRepere { width: 6px; height: 6px; background: var(--cs-neon); box-shadow: 0 0 8px rgba(56, 189, 248, 0.9); rotate: 45deg; }
-.csSouligne { position: absolute; left: 18px; right: 0; bottom: 0; height: 1px; background: var(--cs-neon); transform-origin: 0 50%; scale: 0.25 1; transition: scale var(--cs-moyen) var(--cs-ease); box-shadow: 0 0 6px rgba(56, 189, 248, 0.8); }
+.csSouligne { position: absolute; left: 16px; right: 0; bottom: 0; height: 1px; background: var(--cs-neon); transform-origin: 0 50%; scale: 0.25 1; transition: scale var(--cs-moyen) var(--cs-ease); box-shadow: 0 0 6px rgba(56, 189, 248, 0.8); }
 .csBouton[data-variante="tertiaire"]:hover .csSouligne, .csBouton[data-variante="tertiaire"]:focus-visible .csSouligne { scale: 1 1; }
 .csBouton[data-variante="tertiaire"] .csBoutonFleche { color: var(--cs-neon); }
 

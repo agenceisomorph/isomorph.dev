@@ -232,7 +232,7 @@ export function HeroTunnel() {
         type="button"
         aria-label={pause ? "Reprendre l'animation" : "Mettre en pause l'animation"}
         onClick={() => setPause((p) => !p)}
-        className="absolute bottom-4 right-4 z-20 rounded-sm border border-[#7dd3fc]/25 bg-[#02060d]/65 px-3 py-1.5 text-xs text-[#7dd3fc]/60 transition-colors hover:border-[#7dd3fc]/55 hover:text-[#7dd3fc]"
+        className="absolute bottom-4 right-4 z-20 rounded-sm border border-[#7dd3fc]/25 bg-[#02060d]/65 min-h-[30px] px-3 py-1.5 text-xs text-[#7dd3fc]/60 transition-colors hover:border-[#7dd3fc]/55 hover:text-[#7dd3fc]"
         style={{ outline: "none" }}
         onFocus={(e) => {
           (e.currentTarget as HTMLButtonElement).style.borderColor = "#7dd3fc";

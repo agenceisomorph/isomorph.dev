@@ -245,7 +245,7 @@ function MenuBurger({
             </ul>
           </nav>
 
-          <div className="shrink-0 px-4 py-4 md:px-6 border-t border-[var(--trait)]" style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}>
+          <div className="shrink-0 px-4 py-4 md:px-6 border-t border-[var(--trait)]" style={{ paddingBottom: "max(13px, env(safe-area-inset-bottom))" }}>
             <SelecteurLangue locale={locale} pathname={pathname} />
           </div>
         </div>,

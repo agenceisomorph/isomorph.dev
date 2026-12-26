@@ -236,7 +236,7 @@ export function HeroCoeurQuantique() {
         aria-label={
           paused ? "Reprendre l'animation" : "Mettre en pause l'animation"
         }
-        className="absolute bottom-5 right-5 z-30 rounded-sm border border-white/15 bg-[#02060d]/70 px-3 py-1.5 text-[11px] text-white/50 backdrop-blur-sm transition-colors focus-visible:border-[#7dd3fc]/60 focus-visible:text-white/80 hover:border-[#7dd3fc]/40 hover:text-white/80"
+        className="absolute bottom-5 right-5 z-30 rounded-sm border border-white/15 bg-[#02060d]/70 min-h-[31px] px-3 py-1.5 text-[11px] text-white/50 backdrop-blur-sm transition-colors focus-visible:border-[#7dd3fc]/60 focus-visible:text-white/80 hover:border-[#7dd3fc]/40 hover:text-white/80"
         style={{ outline: "none" }}
         onClick={() => setPaused((p) => !p)}
       >
